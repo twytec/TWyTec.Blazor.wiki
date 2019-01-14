@@ -17,6 +17,10 @@
     Show ContentDialog
 </button>
 
+<button onclick="@ShowAwaitContentDialog">
+    Show ContentDialog await for close.
+</button>
+
 <ContentDialog ref="contentDlg">
     <div style="text-align: center;">
         <p>Hello World</p>
@@ -33,6 +37,12 @@
     void ShowContentDialog()
     {
         contentDlg.Show();
+    }
+
+    async void ShowAwaitContentDialog()
+    {
+        await contentDlg.ShowAsync();
+        this.StateHasChanged();
     }
 
     void CloseContentDialog()
