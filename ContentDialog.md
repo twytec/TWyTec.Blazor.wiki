@@ -1,5 +1,3 @@
-# ContentDialog
-
 | Parameter/Property             | Value     |
 | ------------------------------ | --------- |
 | WrapperClass                   | CSS Class |
