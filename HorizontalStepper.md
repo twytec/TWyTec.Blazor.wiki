@@ -2,7 +2,7 @@
 
 @using TWyTec.Blazor
 
-@addTagHelper *, TWyTec.Blazor.Accordion
+@addTagHelper *, TWyTec.Blazor.Stepper
 
 ---
 
