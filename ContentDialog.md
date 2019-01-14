@@ -1,17 +1,31 @@
+### ViewImports
+
+@using TWyTec.Blazor
+
+@addTagHelper *, TWyTec.Blazor.ContentDialog
+
+---
+
+### Propertys
+
 | Parameter/Property             | Value     |
 | ------------------------------ | --------- |
 | WrapperClass                   | CSS Class |
 | ContentClass                   | CSS Class |
 | FadeInStyle                    | CSS Class |
 | FadeOutStyle                   | CSS Class |
+---
+
+### Methodes
 
 | Methods                             | Description                          |
 | ----------------------------------- | ------------------------------------ |
 | void Show()                         | Show ContentDialog                   |
 | async Task ShowAsync()              | Show ContentDialog and wait for hide |
 | void Hide()                         | Hide ContentDialog                   |
+---
 
-## Code
+### Code
 ```html
 <button onclick="@ShowContentDialog">
     Show ContentDialog
@@ -51,8 +65,9 @@
     }
 }
 ```
+---
 
-## Default CSS Classes
+### Default CSS Classes
 ```css
 .TWyTecContentDlgWrapper {
     background-color: rgba(0,0,0,0.5);
@@ -80,7 +95,9 @@
     position: relative;
 }
 ```
-## Custom ContentDialog
+---
+
+### Custom ContentDialog
 
 ```html
 <style>
