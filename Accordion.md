@@ -26,7 +26,7 @@
 | int GetSelectedIndex()              | Get current index       |
 ---
 
-### Demo
+### HTML
 
 ```html
 <Accordion>
