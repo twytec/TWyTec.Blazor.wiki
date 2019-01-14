@@ -1,4 +1,12 @@
-# Accordion
+### ViewImports
+
+@using TWyTec.Blazor
+
+@addTagHelper *, TWyTec.Blazor.Accordion
+
+---
+
+### Propertys
 
 | Parameter/Property             | Value     |
 | ------------------------------ | --------- |
@@ -8,13 +16,18 @@
 | AccordionItemButtonClass       | CSS Class |
 | AccordionItemButtonActiveClass | CSS Class |
 | SelectedIndex                  | int       |
+---
+
+### Methodes
 
 | Methods                             | Description             |
 | ----------------------------------- | ----------------------- |
 | void ChangeSelectedIndex(int index) | change index and reload |
 | int GetSelectedIndex()              | Get current index       |
+---
 
-## HTML
+### Demo
+
 ```html
 <Accordion>
     <AccordionItem Header="Accordion 1">
@@ -28,8 +41,9 @@
     </AccordionItem>
 </Accordion>
 ```
+---
 
-## Default CSS Classes
+### Default CSS Classes
 ```css
 .TWyTecAccordion {
     width: 100%;
